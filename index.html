@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Orthopaedic Consultation - OrthoNow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">OrthoNow</div>
+        <div class="tagline">Expert Orthopaedic Care</div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h1 class="headline">Get an Expert Orthopaedic Opinion</h1>
+            <p class="subheadline">
+                Book your consultation with OrthoNow's specialist doctors. Experienced care for knee pain, back pain, and sports injuries.
+            </p>
+        </section>
+
+        <section class="trust-section">
+            <div class="trust-title">Why Choose OrthoNow</div>
+            <div class="trust-items">
+                <div class="trust-item">
+                    <div class="trust-item-value">9+</div>
+                    <div class="trust-item-label">Clinics Across South India</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-item-value">50+</div>
+                    <div class="trust-item-label">Expert Specialists</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-item-value">
+                        4.8<i data-lucide="star" class="star-icon"></i>
+                    </div>
+                    <div class="trust-item-label">Patient Rating</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="form-heading">Book Your Consultation</div>
+
+            <form id="consultationForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Enter your full name" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="Enter your 10-digit number" 
+                        pattern="[0-9]{10}" 
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn-submit">Book Consultation</button>
+            </form>
+
+            <div class="thank-you-state" id="thankYouState">
+                <div class="thank-you-icon">
+                    <i data-lucide="check-circle"></i>
+                </div>
+                <h2 class="thank-you-heading">We've Received Your Request</h2>
+                <p class="thank-you-message">
+                    Thank you! Our team will call you within 2 hours to confirm your appointment and discuss your health concerns. We look forward to helping you.
+                </p>
+            </div>
+
+            <div class="benefits">
+                <div class="benefits-title">What Happens Next</div>
+                <div class="benefit-item">
+                    <span class="benefit-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                    <span>Confirmation call within 2 hours</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                    <span>Choose your preferred clinic location</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                    <span>Consultation with a specialist doctor</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                    <span>Treatment plan tailored to your needs</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p class="footer-text">
+            OrthoNow Clinics | Bengaluru • Hyderabad • Chennai
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
